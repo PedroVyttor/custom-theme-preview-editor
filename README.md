@@ -1,5 +1,7 @@
 # custom_theme_preview_editor
 
+<img width="1222" height="857" alt="image" src="https://github.com/user-attachments/assets/0aaf2cdb-6615-44ba-9782-5691fa24d873" />
+
 PS4 Custom Theme Preview Editor
 
 Um editor visual desenvolvido em Python para criar prévias de temas personalizados para o PlayStation 4.
